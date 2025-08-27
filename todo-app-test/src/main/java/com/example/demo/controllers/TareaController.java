@@ -8,7 +8,6 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/tareas")
-@CrossOrigin(origins = "http://localhost:3000") // Permitir React
 public class TareaController {
 
     private final TareaService service;
